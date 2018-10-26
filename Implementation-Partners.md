@@ -23,6 +23,7 @@ Software compatible with the u3m format
 
 ### Q4/2018
 
+### BrowZwear
 <img src="https://media.licdn.com/dms/image/C4D0BAQG9JSbhcqGvNw/company-logo_200_200/0?e=1548892800&v=beta&t=bAeYFjhUbdiKnXjZiRzYp17mZSOiCtHfGYZdY2dJnes" width="150px" alt="BrowZwear">
 
 
