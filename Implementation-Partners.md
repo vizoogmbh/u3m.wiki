@@ -1,4 +1,4 @@
-High level roadmap per company using u3m
+Software compatible with the u3m format
 
 
 ### Vizoo 
