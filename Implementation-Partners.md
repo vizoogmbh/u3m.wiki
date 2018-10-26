@@ -6,6 +6,10 @@ High level roadmap per company using u3m
 
 * Capturing and processing of PBR textures in u3m format
 
+
+***
+
+
 ### Blender
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Logo_Blender.svg" height="60px" alt="Blender">
 
