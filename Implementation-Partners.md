@@ -1,4 +1,4 @@
-High level roadmap per company implementing u3m
+High level roadmap per company using u3m
 
 ## Finsihed u3m implementation
 
