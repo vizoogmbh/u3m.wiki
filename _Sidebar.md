@@ -1,6 +1,7 @@
 
   * [Home](./Home)
   * [Purpose of Wiki](./Purpose-of-Wiki)
-  * [How to contribute](./How-to-contribute)
+  * [How to contribute to u3m](./How-to-contribute)
+  * [How to implement u3m](./How-to-implement)
   * [Implementation Partners](./Implementation-Partners)
 
