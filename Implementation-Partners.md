@@ -13,3 +13,9 @@ High level roadmap per company implementing u3m
 ### Q4/2018
 
 ### Q1/2019
+
+### Q2/2019
+
+### Q3/2019
+
+### Q4/2019
