@@ -1,8 +1,8 @@
 High level roadmap per company implementing u3m
 
-# Implementation finished
+## Implementation finished
 
-## Blender
+### Blender
 * Blender plugin to load u3m Materials
 
-# Ongoing implementation
+## Ongoing implementation
