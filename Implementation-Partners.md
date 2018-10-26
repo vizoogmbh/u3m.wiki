@@ -11,7 +11,7 @@ Software compatible with the u3m format
 
 
 ### Blender
-<img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Logo_Blender.svg" height="60px" alt="Blender">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Logo_Blender.svg" height="100px" alt="Blender">
 
 * Blender plugin script to load u3m materials directly into your blender scene
 * Download from [Todo: enter download link here]
