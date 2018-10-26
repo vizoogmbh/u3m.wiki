@@ -1,9 +1,7 @@
 High level roadmap per company implementing u3m
 
 ## Implementation finished
-![Blender](https://upload.wikimedia.org/wikipedia/commons/3/3c/Logo_Blender.svg)
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Logo_Blender.svg" width="48">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Logo_Blender.svg" width="200px" alt="Blender">
 
 
 
