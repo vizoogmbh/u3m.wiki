@@ -1,7 +1,8 @@
 A brand new format for digital materials: The Unified 3D Material serves as a bridge between software applications in the fashion industry.
 
 ## Aligned visualization
-U3M is based on a PBR shading standard, giving digital materials the same or similar appearance in every application.
+U3M is based on a PBR (physically based rendering) shading standard, giving digital materials the same or similar appearance in every application. The underlying PBR shader is the (Disney) Principled Shader.
+[Disney Principled Shading Paper](https://disney-animation.s3.amazonaws.com/library/s2012_pbs_disney_brdf_notes_v2.pdf)
 
 ## Combined physical and visual data 
 U3M enables 3D CAD vendors to embed their physical measurements
