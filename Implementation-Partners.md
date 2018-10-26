@@ -2,6 +2,7 @@ High level roadmap per company implementing u3m
 
 ## Finsihed u3m implementation
 
+### Vizoo
 <img src="https://www.xing.com/img/custom/cp/assets/logo/b/7/e/158590/square_128px/Pixel_Vizoo_2k.jpg" height="100px" alt="Vizoo">
 
 * Capturing and processing of PBR textures in u3m format
