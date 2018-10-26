@@ -16,6 +16,9 @@ High level roadmap per company using u3m
 * Blender plugin script to load u3m materials directly into your blender scene
 * Download from [Todo: enter download link here]
 
+
+***
+
 ## Further implementation timeline
 
 ### Q4/2018
