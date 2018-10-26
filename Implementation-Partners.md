@@ -23,6 +23,9 @@ Software compatible with the u3m format
 
 ### Q4/2018
 
+<img src="https://media.licdn.com/dms/image/C4D0BAQG9JSbhcqGvNw/company-logo_200_200/0?e=1548892800&v=beta&t=bAeYFjhUbdiKnXjZiRzYp17mZSOiCtHfGYZdY2dJnes" height="60px" alt="BrowZwear">
+
+
 ### Q1/2019
 
 ### Q2/2019
