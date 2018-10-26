@@ -1,12 +1,15 @@
 High level roadmap per company implementing u3m
 
-## Implementation finished
+## Finsihed u3m implementation
 
 ### Blender
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Logo_Blender.svg" width="200px" alt="Blender">
 
-* Blender plugin to load u3m Materials
+* Blender plugin script to load u3m materials directly into your blender scene
 * Download from [Todo: enter download link here]
 
-## Ongoing implementation
+## Further implementation timeline
 
+### Q4/2018
+
+### Q1/2019
