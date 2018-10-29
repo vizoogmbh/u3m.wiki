@@ -15,6 +15,7 @@ Software compatible with the u3m format
 
 * Blender plugin script to load u3m materials directly into your blender scene
 * Download from [Todo: enter download link here]
+* The plugin is based on the [Principled Shader](https://docs.blender.org/manual/fi/dev/render/cycles/nodes/types/shaders/principled.html)
 
 
 ***
