@@ -1,7 +1,7 @@
 Software compatible with the u3m format
 
 
-### [Vizoo](https://www.vizoo3d.com/)
+### Vizoo
 <img src="https://www.xing.com/img/custom/cp/assets/logo/b/7/e/158590/square_128px/Pixel_Vizoo_2k.jpg" width="100px" alt="Vizoo" >
 
 * Capturing and processing of PBR textures in u3m format
