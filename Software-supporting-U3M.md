@@ -2,7 +2,8 @@ Software compatible with the u3m format
 
 
 ### Vizoo
-<img src="https://www.xing.com/img/custom/cp/assets/logo/b/7/e/158590/square_128px/Pixel_Vizoo_2k.jpg" width="100px" alt="Vizoo" >
+<a href="https://www.vizoo3d.com">
+<img src="https://www.xing.com/img/custom/cp/assets/logo/b/7/e/158590/square_128px/Pixel_Vizoo_2k.jpg" width="100px" alt="Vizoo"></a>
 
 * Vizoo xTex hard- and software allows capturing and processing of PBR textures in u3m format
 
