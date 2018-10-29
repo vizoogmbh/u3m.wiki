@@ -1,7 +1,6 @@
 Software compatible with the u3m format
 
 
-### Vizoo
 <a href="https://www.vizoo3d.com">
 <img src="https://www.xing.com/img/custom/cp/assets/logo/b/7/e/158590/square_128px/Pixel_Vizoo_2k.jpg" width="100px" alt="Vizoo"></a>
 
@@ -11,7 +10,6 @@ Software compatible with the u3m format
 ***
 
 
-### Blender
 <a href="https://www.blender.org/">
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Logo_Blender.svg" width="140px" alt="Blender"></a>
 
@@ -25,11 +23,10 @@ Software compatible with the u3m format
 
 ### Q4/2018
 
-### BrowZwear
 <a href="https://www.browzwear.com">
 <img src="https://media.licdn.com/dms/image/C4D0BAQG9JSbhcqGvNw/company-logo_200_200/0?e=1548892800&v=beta&t=bAeYFjhUbdiKnXjZiRzYp17mZSOiCtHfGYZdY2dJnes" width="150px" alt="BrowZwear"></a>
 
-* Read u3m format
+* BrowZwear Lotta and V-Stitcher software to read the u3m format
 
 ### Q1/2019
 
