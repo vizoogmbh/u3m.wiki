@@ -20,6 +20,13 @@ Software compatible with the u3m format
 
 ***
 
+<a href="https://virtuality.fashion/">
+<img src="https://i0.wp.com/virtuality.fashion/wp-content/uploads/2017/11/logoNoir_long_fond-transp.png" width="200px" alt="virtuality.fashion"></a>
+
+* U3M files are an accepted format for the V.F 3DaaS (3D as a Service solution)
+* [Press announcement](https://www.whichplm.com/virtual-prototyping-to-make-a-splash-with-real-feel-imagery/)
+
+***
 ## Further implementation timeline
 
 ### Q4/2018
