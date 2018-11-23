@@ -1,14 +1,6 @@
 Software compatible with the u3m format
 
 
-<a href="https://www.vizoo3d.com">
-<img src="https://www.xing.com/img/custom/cp/assets/logo/b/7/e/158590/square_128px/Pixel_Vizoo_2k.jpg" width="100px" alt="Vizoo"></a>
-
-* Vizoo xTex hard- and software allows capturing and processing of PBR textures in u3m format. Font side only. (from Version 181 onwards; Release date: December 2018)
-
-
-***
-
 
 <a href="https://www.blender.org/">
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Logo_Blender.svg" width="140px" alt="Blender"></a>
@@ -20,11 +12,19 @@ Software compatible with the u3m format
 
 ***
 
+
 <a href="https://virtuality.fashion/">
-<img src="https://i0.wp.com/virtuality.fashion/wp-content/uploads/2017/11/logoNoir_long_fond-transp.png" width="200px" alt="virtuality.fashion"></a>
+<img src="https://i0.wp.com/virtuality.fashion/wp-content/uploads/2017/11/logoNoir_long_fond-transp.png" width="220px" alt="virtuality.fashion"></a>
 
 * U3M files are an accepted format for the V.F 3DaaS (3D as a Service solution)
 * [Press announcement](https://www.whichplm.com/virtual-prototyping-to-make-a-splash-with-real-feel-imagery/)
+
+***
+
+<a href="https://www.vizoo3d.com">
+<img src="https://www.xing.com/img/custom/cp/assets/logo/b/7/e/158590/square_128px/Pixel_Vizoo_2k.jpg" width="100px" alt="Vizoo"></a>
+
+* Vizoo xTex hard- and software allows capturing and processing of PBR textures in u3m format. Font side only. (from Version 181 onwards; Release date: December 2018)
 
 ***
 ## Further implementation timeline
