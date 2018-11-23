@@ -1,7 +1,6 @@
 Software compatible with the u3m format
 
 
-
 <a href="https://www.blender.org/">
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Logo_Blender.svg" width="140px" alt="Blender"></a>
 
