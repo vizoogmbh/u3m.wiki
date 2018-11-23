@@ -4,5 +4,5 @@ Welcome to the u3m Github Page
 
 *Content*
 [[Purpose of Wiki]]
-[[Build Instructions]]
+[[The purpose of u3m]]
 [[Migration Guide]]
