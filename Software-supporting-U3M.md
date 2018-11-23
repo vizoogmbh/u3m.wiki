@@ -1,4 +1,4 @@
-Software compatible with the u3m format
+These tools are currently compatible with the U3M format:
 
 
 <a href="https://www.blender.org/">
