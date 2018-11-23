@@ -1,4 +1,4 @@
-<img src="https://www.u3m.info/_src/logo.png" width="300px" alt="U3M Logo"></a>
+<img src="http://u3m.info/_src/logo_smallest_text.png" alt="U3M Logo"></a>
 
 Welcome to the u3m Github Page
 
