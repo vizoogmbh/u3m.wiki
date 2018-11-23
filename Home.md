@@ -6,7 +6,7 @@ Welcome to the u3m Github Page
 
 [[Purpose of Wiki]]
 
-[[The purpose of u3m]]
+[[The purpose of U3M]]
 
 [[How to contribute]]
 
