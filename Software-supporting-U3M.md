@@ -28,7 +28,7 @@ These tools are currently compatible with the U3M format:
 ***
 ## Further implementation timeline
 
-### Q4/2018
+### Q1/2019
 
 <a href="https://www.browzwear.com">
 <img src="https://media.licdn.com/dms/image/C4D0BAQG9JSbhcqGvNw/company-logo_200_200/0?e=1548892800&v=beta&t=bAeYFjhUbdiKnXjZiRzYp17mZSOiCtHfGYZdY2dJnes" width="150px" alt="BrowZwear"></a>
