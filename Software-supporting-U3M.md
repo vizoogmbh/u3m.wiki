@@ -35,7 +35,7 @@ These tools are currently compatible with the U3M format:
 
 * **BrowZwear** Lotta and V-Stitcher software to support import and export of the U3M format
 
-
+<br><br>
 <a href="https://www.human-solutions.com/">
 <img src="https://www.human-solutions.com/vidya/upload/hslogo/hs_logo.png" width="150px" alt="Human Solutions"></a>
 
