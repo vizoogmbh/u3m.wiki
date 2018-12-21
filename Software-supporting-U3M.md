@@ -46,3 +46,9 @@ These tools are currently compatible with the U3M format:
 <img src="https://beproduct-cdn-web.azureedge.net/Content/public/svg/be-social-logo.svg?t=636652607460000000" width="150px" alt="beProduct"></a>
 
 * **beProduct** to import U3M
+
+<br><br>
+<a href="https://www.swatchbook.us/">
+<img src="https://www.swatchbook.us/images/logo-56792df00e.png" width="150px" alt="Swatchbook"></a>
+
+* **swatchbook** to import U3M
