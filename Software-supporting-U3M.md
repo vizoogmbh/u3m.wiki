@@ -49,6 +49,6 @@ These tools are currently compatible with the U3M format:
 
 <br><br>
 <a href="https://www.swatchbook.us/">
-<img src="https://www.swatchbook.us/images/logo-56792df00e.png" width="120px" alt="Swatchbook"></a>
+<img src="https://www.swatchbook.us/images/logo-56792df00e.png" width="100px" alt="Swatchbook"></a>
 
 * **swatchbook** to import U3M
