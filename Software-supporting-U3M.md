@@ -5,7 +5,7 @@ These tools are currently compatible with the U3M format:
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Logo_Blender.svg" width="140px" alt="Blender"></a>
 
 * **Blender** plugin script to load u3m materials directly into your blender scene
-* Download from here: [Blender.zip](https://customers.vizoo3d.com/wp-content/uploads/2018/10/Blender.zip).
+* Download from here: [Blender.zip](https://customers.vizoo3d.com/wp-content/uploads/2019/01/Blender.zip).
 * The plugin generate materials based on the Blender [Principled Shader](https://docs.blender.org/manual/fi/dev/render/cycles/nodes/types/shaders/principled.html) node 
 
 
