@@ -57,3 +57,11 @@ These tools are currently compatible with the U3M format:
 <img src="https://www.swatchbook.us/images/logo-56792df00e.png" width="100px" alt="Swatchbook"></a>
 
 * **swatchbook** to import U3M
+
+***
+
+<br><br>
+<a href="https://atom-shoemaster.com/">
+<img src="https://atom-shoemaster.com/wp-content/themes/iimage-boiler/assets/images/logo.png" width="100px" alt="Swatchbook"></a>
+
+* **shoemaster** to import U3M
