@@ -62,6 +62,6 @@ These tools are currently compatible with the U3M format:
 
 <br><br>
 <a href="https://atom-shoemaster.com/">
-<img src="https://atom-shoemaster.com/wp-content/themes/iimage-boiler/assets/images/logo.png" width="130px" alt="shoemaster"></a>
+<img src="https://atom-shoemaster.com/wp-content/themes/iimage-boiler/assets/images/logo.png" width="170px" alt="shoemaster"></a>
 
 * **atom shoemaster** to import U3M
