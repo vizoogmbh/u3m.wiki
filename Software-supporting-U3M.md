@@ -1,4 +1,4 @@
-### These tools are currently compatible with the U3M format:
+### These tools are already compatible with the U3M format:
 
 
 <a href="https://www.blender.org/">
@@ -26,9 +26,8 @@
 * **Vizoo** xTex hard- and software allows capturing and processing of PBR textures in U3M format; front side only. Version 2.0 [announcement](https://customers.vizoo3d.com/wp-content/uploads/2018/12/xTexVersion2.0_announcement.pdf)
 
 ***
-## Further implementation timeline
 
-### Planned for 2019
+### Further implementation timeline: planned for 2019
 
 <a href="https://www.browzwear.com">
 <img src="https://media.licdn.com/dms/image/C4D0BAQG9JSbhcqGvNw/company-logo_200_200/0?e=1548892800&v=beta&t=bAeYFjhUbdiKnXjZiRzYp17mZSOiCtHfGYZdY2dJnes" width="150px" alt="BrowZwear"></a>
