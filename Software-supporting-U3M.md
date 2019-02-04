@@ -30,7 +30,7 @@
 ### Further implementation timeline: planned for 2019
 
 <a href="https://www.browzwear.com">
-<img src="https://media.licdn.com/dms/image/C4D0BAQG9JSbhcqGvNw/company-logo_200_200/0?e=1548892800&v=beta&t=bAeYFjhUbdiKnXjZiRzYp17mZSOiCtHfGYZdY2dJnes" width="150px" alt="BrowZwear"></a>
+<img src="https://browzwear.com/wp-content/uploads/2018/02/Browzwear-logoX2.png" width="150px" alt="BrowZwear"></a>
 
 * **BrowZwear** Lotta and V-Stitcher software to support import and export of the U3M format
 
