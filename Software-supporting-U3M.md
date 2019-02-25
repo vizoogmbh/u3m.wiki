@@ -1,4 +1,4 @@
-### <u>These tools are already compatible with the U3M format:</u>
+## <u>These tools are already compatible with the U3M format:</u>
 
 <br>
 <a href="https://www.blender.org/">
@@ -34,7 +34,7 @@
 
 ***
 
-### Further implementation timeline: planned for 2019
+## <u>Further implementation timeline: planned for 2019</u>
 
 <a href="https://www.browzwear.com">
 <img src="https://browzwear.com/wp-content/uploads/2018/02/Browzwear-logoX2.png" width="150px" alt="BrowZwear"></a>
