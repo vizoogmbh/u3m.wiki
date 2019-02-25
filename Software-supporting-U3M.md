@@ -10,7 +10,7 @@
 
 ***
 
-<br><br>
+<br>
 <a href="https://us.beproduct.com/">
 <img src="https://beproduct-cdn-web.azureedge.net/Content/public/svg/be-social-logo.svg?t=636652607460000000" width="150px" alt="beProduct"></a>
 
