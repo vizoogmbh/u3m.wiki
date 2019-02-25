@@ -4,7 +4,7 @@
 <a href="https://www.blender.org/">
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Logo_Blender.svg" width="140px" alt="Blender"></a>
 
-* **Blender** plugin script to load u3m materials directly into your blender scene
+* **Blender** plugin script to load U3M materials directly into your blender scene (created by Vizoo)
 * Download from here: [Blender.zip](https://customers.vizoo3d.com/wp-content/uploads/2019/01/Blender.zip).
 * The plugin generate materials based on the Blender [Principled Shader](https://docs.blender.org/manual/fi/dev/render/cycles/nodes/types/shaders/principled.html) node 
 
@@ -65,3 +65,11 @@
 <img src="https://atom-shoemaster.com/wp-content/themes/iimage-boiler/assets/images/logo.png" width="170px" alt="shoemaster"></a>
 
 * **atom shoemaster** to import U3M
+
+***
+
+<br><br>
+<a href="https://www.foundry.com/products/modo/">
+<img src="https://www.foundry.com/sites/default/files/product-logos/website_productpages-logos_MODO_white.svg" width="140px" alt="Modo" color="black"></a>
+
+* **Modo** plugin script to load U3M materials directly into your Modo scene (created by Vizoo)
