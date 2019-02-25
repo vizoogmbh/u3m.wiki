@@ -70,6 +70,6 @@
 
 <br><br>
 <a href="https://www.foundry.com/products/modo/">
-<img src="https://www.foundry.com/sites/default/files/product-logos/website_productpages-logos_MODO_white.svg" width="140px" alt="Modo" color="black"></a>
+<img src="https://www.foundry.com/sites/default/files/product-logos/website_productpages-logos_MODO_gray.svg" width="140px" alt="Modo"></a>
 
 * **Modo** plugin script to load U3M materials directly into your Modo scene (created by Vizoo)
