@@ -8,6 +8,13 @@
 * Download from here: [Blender.zip](https://customers.vizoo3d.com/wp-content/uploads/2019/01/Blender.zip).
 * The plugin generate materials based on the Blender [Principled Shader](https://docs.blender.org/manual/fi/dev/render/cycles/nodes/types/shaders/principled.html) node 
 
+***
+
+<br><br>
+<a href="https://us.beproduct.com/">
+<img src="https://beproduct-cdn-web.azureedge.net/Content/public/svg/be-social-logo.svg?t=636652607460000000" width="150px" alt="beProduct"></a>
+
+* **beProduct** platform importing and writing materials in U3M format.
 
 ***
 
@@ -41,13 +48,7 @@
 
 * **Assyst** vydia to import U3M
 
-***
 
-<br><br>
-<a href="https://us.beproduct.com/">
-<img src="https://beproduct-cdn-web.azureedge.net/Content/public/svg/be-social-logo.svg?t=636652607460000000" width="150px" alt="beProduct"></a>
-
-* **beProduct** to import U3M
 
 ***
 
