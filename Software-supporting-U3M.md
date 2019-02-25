@@ -18,7 +18,7 @@
 
 ***
 
-
+<br>
 <a href="https://virtuality.fashion/">
 <img src="https://i0.wp.com/virtuality.fashion/wp-content/uploads/2017/11/logoNoir_long_fond-transp.png" width="220px" alt="virtuality.fashion"></a>
 
