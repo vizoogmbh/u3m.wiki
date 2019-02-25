@@ -33,7 +33,7 @@
 * **Vizoo** xTex hard- and software allows capturing and processing of PBR textures in U3M format; front side only. Version 2.0 [announcement](https://customers.vizoo3d.com/wp-content/uploads/2018/12/xTexVersion2.0_announcement.pdf)
 
 ***
-
+<br><br>
 ## <u>Further implementation timeline: planned for 2019</u>
 
 <a href="https://www.browzwear.com">
