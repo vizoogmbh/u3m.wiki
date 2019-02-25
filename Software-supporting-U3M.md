@@ -1,4 +1,4 @@
-<u>### These tools are already compatible with the U3M format:</u>
+### <u>These tools are already compatible with the U3M format:</u>
 
 
 <a href="https://www.blender.org/">
