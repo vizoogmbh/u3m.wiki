@@ -9,10 +9,10 @@ U3M enables 3D CAD vendors to embed their physical measurements
 directly into the file, simplifying the material creation process.
 
 ## Efficient and lean workflow
-U3M allows suppliers of digital assets to rely on a single fabric format
+U3M allows suppliers of materials to rely on a single digital fabric format
 serving all their customers, independent of the 3D applications used.
-Be a part of something big!
 
 ## Open source
 U3M’s openness and collaboration principle invites everyone to contribute.
 For further information and access to Github and U3M slack channel reach out to u3m@vizoo3d.com
+Be a part of something big!
