@@ -73,3 +73,11 @@
 <img src="https://www.foundry.com/sites/default/files/product-logos/website_productpages-logos_MODO_gray.svg" width="140px" alt="Modo"></a>
 
 * **Modo** plugin script to load U3M materials directly into your Modo scene (created by Vizoo)
+
+***
+
+<br><br>
+<a href="https://www.keyshot.com/">
+<img src="https://media.keyshot.com/uploads/2017/07/logo-150-wht.png" width="140px" alt="Modo"></a>
+
+* **Keyshot** integration
