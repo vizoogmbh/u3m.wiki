@@ -17,6 +17,12 @@
 * **beProduct** platform importing and writing materials in U3M format including physics.
 
 ***
+<a href="https://www.browzwear.com">
+<img src="https://browzwear.com/wp-content/uploads/2018/02/Browzwear-logoX2.png" width="150px" alt="BrowZwear"></a>
+
+* **BrowZwear** Lotta and V-Stitcher software to support read and write of U3M / U3MA format including physics (Starting 2019 April release)
+
+***
 
 <br>
 <a href="https://virtuality.fashion/">
@@ -36,10 +42,7 @@
 <br><br>
 ## <u>Further implementation timeline: planned for 2019</u>
 
-<a href="https://www.browzwear.com">
-<img src="https://browzwear.com/wp-content/uploads/2018/02/Browzwear-logoX2.png" width="150px" alt="BrowZwear"></a>
 
-* **BrowZwear** Lotta and V-Stitcher software to support import and export of the U3M and U3MA format including physcis (V-Stitcher Version 8.1 in Q2/2019)
 
 ***
 <br><br>
