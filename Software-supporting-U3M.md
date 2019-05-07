@@ -47,7 +47,7 @@
 ***
 <br><br>
 <a href="https://www.human-solutions.com/">
-<img src="https://www.human-solutions.com/vidya/upload/hslogo/hs_logo.png" width="150px" alt="Human Solutions"></a>
+<img src="https://www.human-solutions.com/cms/images/logo-hs_bl.svg" width="150px" alt="Human Solutions"></a>
 
 * **Assyst** vydia to import U3M
 
