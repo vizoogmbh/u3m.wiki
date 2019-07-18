@@ -81,6 +81,22 @@
 
 <br><br>
 <a href="https://www.keyshot.com/">
-<img src="https://media.keyshot.com/uploads/2017/07/logo-150-wht.png" width="140px" alt="Modo"></a>
+<img src="https://media.keyshot.com/uploads/2017/07/logo-150-wht.png" width="140px" alt="Keyshot"></a>
 
 * **Keyshot** integration
+
+***
+
+<br><br>
+<a href="http://www.z-emotion.com/">
+<img src="http://www.z-emotion.com/wp-content/uploads/2019/02/Zlogo___-1.svg" width="140px" alt="zEmotions"></a>
+
+* **zEmotions** integration
+
+***
+
+<br><br>
+<a href="https://www.centricsoftware.com/">
+<img src="https://www.centricsoftware.com/wp-content/uploads/2017/11/Centric-logo-featured-image.jpg" width="140px" alt="Centric"></a>
+
+* **Centric Solutions** integration
