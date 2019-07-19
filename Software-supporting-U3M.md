@@ -97,6 +97,14 @@
 
 <br><br>
 <a href="https://www.centricsoftware.com/">
-<img src="https://www.centricsoftware.com/wp-content/uploads/2017/11/Centric-logo-featured-image.jpg" width="140px" alt="Centric"></a>
+<img src="https://www.centricsoftware.com/wp-content/uploads/2017/11/Centric-logo-featured-image.jpg" width="240px" alt="Centric"></a>
 
 * **Centric Solutions** integration
+
+***
+
+<br><br>
+<a href="https://optitex.com/">
+<img src="https://2xf139ajics5mgyta8oh4p0j-wpengine.netdna-ssl.com/wp-content/themes/optitexrevamp/img/main-nav__logo.png" width="140px" alt="Optitex"></a>
+
+* **EFI Optitex** integration
