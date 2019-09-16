@@ -24,7 +24,7 @@
 
 ***
 
-<br><br>
+<br>
 <a href="https://www.swatchbook.us/">
 <img src="https://www.swatchbook.us/images/logo-56792df00e.png" width="100px" alt="Swatchbook"></a>
 
