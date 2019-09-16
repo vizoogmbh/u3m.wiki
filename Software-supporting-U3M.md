@@ -24,6 +24,14 @@
 
 ***
 
+<br><br>
+<a href="https://www.swatchbook.us/">
+<img src="https://www.swatchbook.us/images/logo-56792df00e.png" width="100px" alt="Swatchbook"></a>
+
+* **swatchbook** to import U3M
+
+***
+
 <br>
 <a href="https://virtuality.fashion/">
 <img src="https://i0.wp.com/virtuality.fashion/wp-content/uploads/2017/11/logoNoir_long_fond-transp.png" width="220px" alt="virtuality.fashion"></a>
@@ -53,13 +61,7 @@
 
 
 
-***
 
-<br><br>
-<a href="https://www.swatchbook.us/">
-<img src="https://www.swatchbook.us/images/logo-56792df00e.png" width="100px" alt="Swatchbook"></a>
-
-* **swatchbook** to import U3M
 
 ***
 
