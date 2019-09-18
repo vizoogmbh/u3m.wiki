@@ -1,13 +1,7 @@
 ## <u>These tools are already compatible with the U3M format:</u>
 
 
-<br><br>
-<a href="https://atom-shoemaster.com/">
-<img src="https://atom-shoemaster.com/wp-content/themes/iimage-boiler/assets/images/logo.png" width="170px" alt="shoemaster"></a>
 
-* **atom shoemaster** to import U3M
-
-***
 
 <br>
 <a href="https://www.blender.org/">
@@ -38,6 +32,14 @@
 <img src="https://www.foundry.com/sites/default/files/product-logos/website_productpages-logos_MODO_gray.svg" width="140px" alt="Modo"></a>
 
 * **Modo** plugin script to load U3M materials directly into your Modo scene (created by Vizoo)
+
+***
+
+<br><br>
+<a href="https://atom-shoemaster.com/">
+<img src="https://atom-shoemaster.com/wp-content/themes/iimage-boiler/assets/images/logo.png" width="170px" alt="shoemaster"></a>
+
+* **atom shoemaster** to import U3M
 
 ***
 
@@ -77,13 +79,7 @@
 * **Assyst** vydia to import U3M
 
 
-
-
-
 ***
-
-
-
 
 
 <br><br>
