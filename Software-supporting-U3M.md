@@ -1,5 +1,14 @@
 ## <u>These tools are already compatible with the U3M format:</u>
 
+
+<br><br>
+<a href="https://atom-shoemaster.com/">
+<img src="https://atom-shoemaster.com/wp-content/themes/iimage-boiler/assets/images/logo.png" width="170px" alt="shoemaster"></a>
+
+* **atom shoemaster** to import U3M
+
+***
+
 <br>
 <a href="https://www.blender.org/">
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Logo_Blender.svg" width="140px" alt="Blender"></a>
@@ -21,6 +30,14 @@
 <img src="https://browzwear.com/wp-content/uploads/2018/02/Browzwear-logoX2.png" width="150px" alt="BrowZwear"></a>
 
 * **BrowZwear** Lotta and V-Stitcher software to support read and write of U3M / U3MA format including physics (Starting 2019 April release)
+
+***
+
+<br><br>
+<a href="https://www.foundry.com/products/modo/">
+<img src="https://www.foundry.com/sites/default/files/product-logos/website_productpages-logos_MODO_gray.svg" width="140px" alt="Modo"></a>
+
+* **Modo** plugin script to load U3M materials directly into your Modo scene (created by Vizoo)
 
 ***
 
@@ -65,21 +82,9 @@
 
 ***
 
-<br><br>
-<a href="https://atom-shoemaster.com/">
-<img src="https://atom-shoemaster.com/wp-content/themes/iimage-boiler/assets/images/logo.png" width="170px" alt="shoemaster"></a>
 
-* **atom shoemaster** to import U3M
 
-***
 
-<br><br>
-<a href="https://www.foundry.com/products/modo/">
-<img src="https://www.foundry.com/sites/default/files/product-logos/website_productpages-logos_MODO_gray.svg" width="140px" alt="Modo"></a>
-
-* **Modo** plugin script to load U3M materials directly into your Modo scene (created by Vizoo)
-
-***
 
 <br><br>
 <a href="https://www.keyshot.com/">
@@ -101,7 +106,7 @@
 <a href="https://www.centricsoftware.com/">
 <img src="https://www.centricsoftware.com/wp-content/uploads/2017/11/Centric-logo-featured-image.jpg" width="240px" alt="Centric"></a>
 
-* **Centric Solutions** integration
+* **Centric Solutions** integration (Planned for Q4/2019)
 
 ***
 
@@ -109,4 +114,4 @@
 <a href="https://optitex.com/">
 <img src="https://2xf139ajics5mgyta8oh4p0j-wpengine.netdna-ssl.com/wp-content/themes/optitexrevamp/img/main-nav__logo.png" width="140px" alt="Optitex"></a>
 
-* **EFI Optitex** integration
+* **EFI Optitex** integration  (Planned for Q4/2019)
