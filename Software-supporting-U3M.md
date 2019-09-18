@@ -66,6 +66,16 @@
 * **Vizoo** xTex hard- and software allows capturing and processing of PBR textures in U3M format; front side only. Version 2.0 [announcement](https://customers.vizoo3d.com/wp-content/uploads/2018/12/xTexVersion2.0_announcement.pdf)
 
 ***
+
+<br>
+<a href="https://www.autodesk.com/products/vred/overview">
+<img src="https://damassets.autodesk.net/content/dam/autodesk/www/products/responsive-imagery/compare-cards/2019/vred-2019-lockup-610x66.png" width="220px" alt="autodesk vred"></a>
+
+* **VRED** plugin script to load U3M materials directly into your Modo scene (created by Vizoo)
+
+
+***
+
 <br><br>
 ## <u>Further implementation timeline: planned for 2019</u>
 
