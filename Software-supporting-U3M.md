@@ -27,7 +27,7 @@
 
 ***
 
-<br><br>
+<br>
 <a href="https://www.foundry.com/products/modo/">
 <img src="https://www.foundry.com/sites/default/files/product-logos/website_productpages-logos_MODO_gray.svg" width="140px" alt="Modo"></a>
 
@@ -35,7 +35,7 @@
 
 ***
 
-<br><br>
+<br>
 <a href="https://atom-shoemaster.com/">
 <img src="https://atom-shoemaster.com/wp-content/themes/iimage-boiler/assets/images/logo.png" width="170px" alt="shoemaster"></a>
 
@@ -69,7 +69,7 @@
 
 <br>
 <a href="https://www.autodesk.com/products/vred/overview">
-<img src="https://damassets.autodesk.net/content/dam/autodesk/www/products/responsive-imagery/compare-cards/2019/vred-2019-lockup-610x66.png" width="220px" alt="autodesk vred"></a>
+<img src="https://damassets.autodesk.net/content/dam/autodesk/www/products/responsive-imagery/compare-cards/2019/vred-2019-lockup-610x66.png" width="420px" alt="autodesk vred"></a>
 
 * **VRED** plugin script to load U3M materials directly into your Modo scene (created by Vizoo)
 
