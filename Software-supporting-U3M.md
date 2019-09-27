@@ -127,6 +127,6 @@ Export U3M materials as MDL or Allegorithmic substance using xTex Version.
 
 <br><br>
 <a href="https://www.audaces.com/">
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSRw9kX5UTMvMplA4n6DexXHvxezJu6hNHYhNCShWJAVJct0rxU" width="300px" alt="Audaces"></a>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSRw9kX5UTMvMplA4n6DexXHvxezJu6hNHYhNCShWJAVJct0rxU" width="100px" alt="Audaces"></a>
 
 * **Audaces** integration  (Planned for end 2019)
