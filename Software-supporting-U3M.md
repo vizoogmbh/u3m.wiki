@@ -85,7 +85,7 @@ Export U3M materials as MDL or Allegorithmic substance using xTex Version.
 ***
 <br><br>
 <a href="https://www.human-solutions.com/">
-<img src="https://www.human-solutions.com/cms/images/logo-hs_bl.svg" width="150px" alt="Human Solutions"></a>
+<img src="https://www.human-solutions.com/cms/images/logo-hs_bl.svg" width="160px" alt="Human Solutions"></a>
 
 * **Assyst** vydia to import U3M
 
@@ -95,7 +95,7 @@ Export U3M materials as MDL or Allegorithmic substance using xTex Version.
 
 <br><br>
 <a href="https://www.keyshot.com/">
-<img src="https://media.keyshot.com/uploads/2017/07/logo-150-wht.png" width="140px" alt="Keyshot"></a>
+<img src="https://media.keyshot.com/uploads/2017/07/logo-150-wht.png" width="180px" alt="Keyshot"></a>
 
 * **Keyshot** integration
 
@@ -127,6 +127,6 @@ Export U3M materials as MDL or Allegorithmic substance using xTex Version.
 
 <br><br>
 <a href="https://www.audaces.com/">
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSRw9kX5UTMvMplA4n6DexXHvxezJu6hNHYhNCShWJAVJct0rxU" width="100px" alt="Audaces"></a>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSRw9kX5UTMvMplA4n6DexXHvxezJu6hNHYhNCShWJAVJct0rxU" width="70px" alt="Audaces"></a>
 
 * **Audaces** integration  (Planned for end 2019)
