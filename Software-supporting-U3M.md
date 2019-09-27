@@ -122,3 +122,11 @@ Export U3M materials as MDL or Allegorithmic substance using xTex Version.
 <img src="https://2xf139ajics5mgyta8oh4p0j-wpengine.netdna-ssl.com/wp-content/themes/optitexrevamp/img/main-nav__logo.png" width="140px" alt="Optitex"></a>
 
 * **EFI Optitex** integration  (Planned for Q4/2019)
+
+***
+
+<br><br>
+<a href="https://www.audaces.com/">
+<img src="https://www.audaces.com/wp-content/themes/Audaces-2018/img/logo.svg" width="140px" alt="Optitex"></a>
+
+* **Audaces** integration  (Planned for end 2019)
