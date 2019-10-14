@@ -35,6 +35,14 @@
 
 ***
 
+<br><br>
+<a href="https://optitex.com/">
+<img src="https://2xf139ajics5mgyta8oh4p0j-wpengine.netdna-ssl.com/wp-content/themes/optitexrevamp/img/main-nav__logo.png" width="140px" alt="Optitex"></a>
+
+* **EFI Optitex** integration  via Material Converter in PDS 019 (<a href="http://help.optitex.com/#t=Material_Converter.htm">link</a>)
+
+***
+
 <br>
 <a href="https://atom-shoemaster.com/">
 <img src="https://atom-shoemaster.com/wp-content/themes/iimage-boiler/assets/images/logo.png" width="170px" alt="shoemaster"></a>
@@ -115,13 +123,6 @@ Export U3M materials as MDL or Allegorithmic substance using xTex Version.
 
 * **Centric Solutions** integration (Planned for Q4/2019)
 
-***
-
-<br><br>
-<a href="https://optitex.com/">
-<img src="https://2xf139ajics5mgyta8oh4p0j-wpengine.netdna-ssl.com/wp-content/themes/optitexrevamp/img/main-nav__logo.png" width="140px" alt="Optitex"></a>
-
-* **EFI Optitex** integration  via Material Converter (<a href="http://help.optitex.com/#t=Material_Converter.htm">link</a>)
 
 ***
 
