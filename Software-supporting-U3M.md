@@ -121,7 +121,7 @@ Export U3M materials as MDL or Allegorithmic substance using xTex Version.
 <a href="https://optitex.com/">
 <img src="https://2xf139ajics5mgyta8oh4p0j-wpengine.netdna-ssl.com/wp-content/themes/optitexrevamp/img/main-nav__logo.png" width="140px" alt="Optitex"></a>
 
-* **EFI Optitex** integration  via Material Converter (<a href="http://help.optitex.com/#t=Material_Converter.htm">)
+* **EFI Optitex** integration  via Material Converter (<a href="http://help.optitex.com/#t=Material_Converter.htm">link</a>)
 
 ***
 
