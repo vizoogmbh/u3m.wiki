@@ -131,3 +131,11 @@ Export U3M materials as MDL or Allegorithmic substance using xTex Version.
 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSRw9kX5UTMvMplA4n6DexXHvxezJu6hNHYhNCShWJAVJct0rxU" width="70px" alt="Audaces"></a>
 
 * **Audaces** integration  (Planned for end 2019)
+
+***
+
+<br><br>
+<a href="https://www.morgantecnica.com/en/">
+<img src="https://www.morgantecnica.com/wp-content/uploads/2015/09/morgan__logo-dark.png" width="70px" alt="Morgan Tecnica"></a>
+
+* **Morgan Tecnica** integration  (Planned for end 2019)
