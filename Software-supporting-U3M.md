@@ -8,7 +8,7 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Logo_Blender.svg" width="140px" alt="Blender"></a>
 
 * **Blender** plugin script to load U3M materials directly into your blender scene (created by Vizoo)
-* Download from here: [Blender.zip](https://customers.vizoo3d.com/wp-content/uploads/2019/01/Blender_U3M_addon_v0.0.8.zip)
+* Download from here (version 0.9 from November 2019): [Blender.zip](https://customers.vizoo3d.com/wp-content/uploads/2019/01/Blender_U3M_addon_v0.0.9.zip)
 * The plugin generate materials based on the Blender [Principled Shader](https://docs.blender.org/manual/fi/dev/render/cycles/nodes/types/shaders/principled.html) node 
 
 ***
