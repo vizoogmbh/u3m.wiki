@@ -52,7 +52,7 @@ Blender adds a U3M workspace tab. In there you will find a U3M Editor and a rend
 <a href="https://www.morgantecnica.com/en/">
 <img src="https://www.morgantecnica.com/wp-content/uploads/2015/09/morgan__logo-dark.png" width="70px" alt="Morgan Tecnica"></a>
 
-***Morgan Tecnica** integration
+* **Morgan Tecnica** supporting U3M
 
 
 <br>
