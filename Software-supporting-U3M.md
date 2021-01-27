@@ -97,12 +97,7 @@ Export U3M materials as MDL or Allegorithmic substance using xTex Version.
 
 ***
 
-<br><br>
-## <u>Further implementation timeline: planned for 2019</u>
 
-
-
-***
 <br><br>
 <a href="https://www.human-solutions.com/">
 <img src="https://www.human-solutions.com/cms/images/logo-hs_bl.svg" width="160px" alt="Human Solutions"></a>
@@ -133,7 +128,7 @@ Export U3M materials as MDL or Allegorithmic substance using xTex Version.
 <a href="https://www.centricsoftware.com/">
 <img src="https://www.centricsoftware.com/wp-content/uploads/2017/11/Centric-logo-featured-image.jpg" width="240px" alt="Centric"></a>
 
-* **Centric Solutions** integration (Planned for Q4/2019)
+* **Centric Solutions** integration
 
 
 ***
@@ -142,7 +137,7 @@ Export U3M materials as MDL or Allegorithmic substance using xTex Version.
 <a href="https://www.audaces.com/">
 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSRw9kX5UTMvMplA4n6DexXHvxezJu6hNHYhNCShWJAVJct0rxU" width="70px" alt="Audaces"></a>
 
-* **Audaces** integration  (Planned for end 2019)
+* **Audaces** integration  (Planned)
 
 ***
 
