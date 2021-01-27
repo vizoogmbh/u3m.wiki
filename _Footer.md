@@ -1,1 +1,1 @@
-For more information also visit the u3m homepage https://www.u3m.info
+For more information also visit the u3m homepage https://www.u3m.info or info@vizoo3d.com
