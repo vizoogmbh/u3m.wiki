@@ -12,4 +12,6 @@ Welcome to the u3m Github Page
 
 [[How to implement]]
 
+[[FAQs]]
+
 [[Software supporting U3M]]
