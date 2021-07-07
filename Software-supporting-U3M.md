@@ -7,9 +7,9 @@
 <a href="https://www.blender.org/">
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Logo_Blender.svg" width="140px" alt="Blender"></a>
 
-* **Blender** plugin script to load U3M materials directly into your blender scene (created by Vizoo)
-* Download from here (version 0.1.2): [Blender.zip](https://customers.vizoo3d.com/wp-content/uploads/2019/01/0.1.2.zip)
-The plugin generate materials based on the Blender [Principled Shader](https://docs.blender.org/manual/fi/dev/render/cycles/nodes/types/shaders/principled.html) node.
+* **U3M Blender Add-on** to load U3M materials directly into your blender scene (created by Vizoo)
+* Download from here (version 1.0): [Blender.zip](https://customers.vizoo3d.com/wp-content/uploads/2021/07/import_export_U3M.zip)
+The plugin generates materials based on the Blender [Principled Shader](https://docs.blender.org/manual/fi/dev/render/cycles/nodes/types/shaders/principled.html) node.
 Use this Plugin to load and save U3M materials in Blender. To install the add-on for Blender go to user preferences, select the add-on tab and install the add-on from this zip file.
 In Blender go to File -> Import -> Unified 3D Material (.u3m).
 Blender adds a U3M workspace tab. In there you will find a U3M Editor and a render tool.
